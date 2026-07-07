@@ -1,0 +1,10 @@
+- Linux administration
+- Docker
+- Reverse proxy
+- CI/CD
+- Monitoring
+- Logging
+- Backups
+- Infrastructure as Code
+- Security hardening
+- Disaster recovery
